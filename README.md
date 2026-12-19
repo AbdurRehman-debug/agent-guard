@@ -16,7 +16,7 @@ pip install -r requirements.txt
 
 ## Structure
 - data/ — HINTBench trajectory data
-- notebooks/ — EDA and prototyping notebooks
+- notebooks/ — EDA and Assignment 3 notebooks
 - src/ — reusable pipeline code (Assignment 4 onward)
 - reports/ — assignment reports and figures
 
