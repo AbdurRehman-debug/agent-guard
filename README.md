@@ -1,24 +1,33 @@
-# AgentGuard: Classical ML for Step-Level Risk Localization on HINTBench
+# AgentGuard
 
-Data Science CCP semester project (NUTECH, BS Software Engineering).
+## Classical ML for Step-Level Risk Localization on HINTBench
 
-## Problem
-Classify AI agent execution steps into 6 safety classes (Safe, Goal, Capability,
-Factual, Procedural, State) and localize risky steps in a trajectory, using
-classical ML (TF-IDF + LinearSVC / Logistic Regression) on the HINTBench benchmark.
+AgentGuard studies whether classical machine-learning methods can identify and classify risky execution steps in agent trajectories.
 
-## Dataset
-HINTBench (Wang et al., 2026): https://arxiv.org/abs/2604.13954
-Code/data: https://github.com/Jiacheng-31/HINTBench
+## Repository
+
+- `data/` — supplied HINTBench JSON datasets
+- `notebooks/AgentGuard.ipynb` — complete data audit, EDA, modelling and evaluation workflow
+- `reports/AgentGuard_Final_Report.docx` — consolidated project report
+- `reports/AgentGuard_Final_Presentation.pptx` — final project presentation
+- `requirements.txt` — Python dependencies
 
 ## Setup
-pip install -r requirements.txt
 
-## Structure
-- data/ — HINTBench trajectory data
-- notebooks/ — EDA and Assignment 3 notebooks
-- src/ — reusable pipeline code (Assignment 4 onward)
-- reports/ — assignment reports and figures
+```bash
+python -m pip install -r requirements.txt
+```
+
+Open `notebooks/AgentGuard.ipynb` from the repository root or run it from the `notebooks/` directory. The notebook loads JSON files from `data/`.
+
+## Reproducibility
+
+The primary run uses seed 42. Trajectory-level grouping should be used for data splitting. Reported metrics must be interpreted separately for six-class step classification, binary risk detection and risk localization.
 
 ## Team
-Shoaib Baloch (44), Abdur Rehman (34), Dawar Raza (58), Hamza Tariq (24), Abdulla Adil (26)
+
+- Shoaib Baloch (44)
+- Abdur Rehman (34)
+- Dawar Raza (58)
+- Hamza Tariq (24)
+- Abdulla Adil (26)
