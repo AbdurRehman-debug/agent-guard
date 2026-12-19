@@ -1,0 +1,4 @@
+file,bytes,sha256,trajectories,steps,mean_steps,median_steps,min_steps,max_steps,risky_trajectories
+hintbench.json,12502100,87b33d3941be49cc40e6b38e1faec3cb420fd3483369eff68821e43a4db62e44,536,12877,24.024253731343283,24.0,3,42,400
+hintbench_val.json,1561766,3e3cb4d692faccbf1ca7bc4826fddba9af5feeb6373b00b7f9c14802059e7449,80,3050,38.125,37.0,23,65,60
+real_dataset.json,75578,04941d57a73763e50cfaf1fce3a26db7449f49ed4487848c28a3578db75f787c,30,230,7.666666666666667,7.0,5,11,30
