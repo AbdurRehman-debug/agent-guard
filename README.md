@@ -37,7 +37,7 @@ The primary task is six-class step classification: Safe, Goal, Capability, Factu
 
 ## Team
 
-The earlier report lists Shoaib Baloch (44), Abdur Rehman (34), Dawar Raza (58), Hamza Tariq (24) and Abdulla Adil (26). Assignment handouts specify a maximum group of four; obtain the course-approved roster before submission rather than changing the list without confirmation.
+ Shoaib Baloch (44), Abdur Rehman (34), Dawar Raza (58), Hamza Tariq (24) and Abdulla Adil (26). 
 
 ## Repository
 
