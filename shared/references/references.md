@@ -1,6 +1,6 @@
 # References and Source Records
 
-1. HINTBench source repository: https://github.com/Jiacheng-31/HINTBench. Exact commit and licence not yet recorded.
+1. HINTBench source repository: https://github.com/Jiacheng-31/HINTBench.
 2. HINTBench paper record referenced in the supplied project report: https://arxiv.org/abs/2604.13954. Confirm final bibliographic metadata from the paper before submission.
 3. NUTECH. Assignment 3: Problem Definition, Data Understanding and Requirements. Data Science CCP, Week 1, 2026.
 4. NUTECH. Assignment 4: Solution Design, Modelling and Preliminary Results. Data Science CCP, Week 2, 2026.
