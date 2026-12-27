@@ -4,15 +4,14 @@
 
 AgentGuard evaluates whether lightweight classical models can classify agent execution steps into six classes and help localize risk within trajectories.
 
-## Separate submissions
+## Repository structure
 
-- `01_Assignment_3/` — data understanding, quality audit and EDA
-- `02_Assignment_4/` — cumulative Assignment 3 plus solution design and preliminary modelling
-- `03_Final_CCP/` — final-stage end-to-end notebook, report, presentation and evidence
-- `00_Project_Audit/` — source-of-truth, status, decisions and detailed instructor checklist
-- `04_Shared/` — shared code, data dictionary, references and pinned dependencies
-- `05_Research_Development/archive/` — clearly labelled earlier working drafts and outputs
-- `data/` — supplied JSON files; redistribution permission still requires confirmation
+- `01_Assignment_3/` — Week 1: data understanding, quality audit, EDA notebook, figures, outputs and report
+- `02_Assignment_4/` — Week 2: cumulative A3 + solution design, preliminary modelling, figures, outputs and report
+- `03_Final_CCP/` — Week 3: final end-to-end notebook, report, presentation, outputs and evidence (`AI_Assistance_Log.md`, `demo_steps.md`)
+- `04_Shared/` — shared data-loading module (`src/agentguard_data.py`), data dictionary and references
+- `data/` — supplied HINTBench JSON files (redistribution permission still requires confirmation)
+- `requirements.txt` — pinned Python dependencies for reproducible execution
 
 ## Setup and execution
 
@@ -21,7 +20,7 @@ python -m pip install -r requirements.txt
 python -m ipykernel install --user --name agentguard --display-name "Python (AgentGuard)"
 ```
 
-From the repository root, execute a submission notebook with:
+From the repository root, execute any submission notebook end to end:
 
 ```powershell
 python -m nbconvert --to notebook --execute 01_Assignment_3/notebooks/AgentGuard_Assignment_3.ipynb --inplace
@@ -29,7 +28,12 @@ python -m nbconvert --to notebook --execute 02_Assignment_4/notebooks/AgentGuard
 python -m nbconvert --to notebook --execute 03_Final_CCP/notebooks/AgentGuard_Final_CCP.ipynb --inplace
 ```
 
-Generated figures and tables are placed under each submission's `figures/` and `outputs/` folders. The A4/final model uses seed 42 and an internal trajectory-grouped split. The test metrics are internal to the supplied main file and are not official HINTBench scores.
+## Expected outputs and reproducibility
+
+- **Assignment 3:** `01_Assignment_3/outputs/dataset_inventory.csv` and figures `figure_01`–`figure_04` under `01_Assignment_3/figures/`.
+- **Assignment 4:** `annotation_audit.json`, `canonical_step_table.csv`, `validation_model_comparison.csv`, `internal_test_predictions.csv`, `predicted_risk_regions.json` and `run_summary.json` under `02_Assignment_4/outputs/`, plus `02_Assignment_4/figures/figure_01_architecture.png`.
+- **Final CCP:** the same core evaluation artifacts under `03_Final_CCP/outputs/`, with the final report in `03_Final_CCP/reports/` and slides in `03_Final_CCP/presentation/`.
+- **Random seed:** `42` with an internal trajectory-grouped split. Internal test metrics are computed on the supplied main file and are not official HINTBench benchmark scores.
 
 ## Project boundaries
 
