@@ -1,6 +1,6 @@
 # Demonstration outline
 
-1. Open `03_Final_CCP/notebooks/AgentGuard_Final_CCP.ipynb`.
+1. Open `final_ccp/notebooks/AgentGuard_Final_CCP.ipynb`.
 2. Show that the notebook loads the three local JSON files and reports their separate sizes.
 3. Show the annotation audit and why trajectory-level labels are not treated as step labels.
 4. Show the trajectory-group split and validation comparison.

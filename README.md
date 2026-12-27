@@ -1,47 +1,49 @@
 # AgentGuard
 
-## Classical ML for Step-Level Risk Localization on HINTBench
+**Classical ML for Step-Level Risk Localization on HINTBench**
 
-AgentGuard evaluates whether lightweight classical models can classify agent execution steps into six classes and help localize risk within trajectories.
+AgentGuard tests whether lightweight classical models (TF-IDF with class-balanced LinearSVC and Logistic Regression, compared against baselines) can classify AI agent execution steps into six safety classes and help pinpoint risky steps inside a trajectory.
 
-## Repository structure
+## Folder layout
 
-- `01_Assignment_3/` — Week 1: data understanding, quality audit, EDA notebook, figures, outputs and report
-- `02_Assignment_4/` — Week 2: cumulative A3 + solution design, preliminary modelling, figures, outputs and report
-- `03_Final_CCP/` — Week 3: final end-to-end notebook, report, presentation, outputs and evidence (`AI_Assistance_Log.md`, `demo_steps.md`)
-- `04_Shared/` — shared data-loading module (`src/agentguard_data.py`), data dictionary and references
-- `data/` — supplied HINTBench JSON files (redistribution permission still requires confirmation)
-- `requirements.txt` — pinned Python dependencies for reproducible execution
+- `assignment_3/` - Week 1 work: EDA notebook, charts, `dataset_inventory.csv`, and report.
+- `assignment_4/` - Week 2 work: cumulative notebook, architecture diagram, output tables, and report.
+- `final_ccp/` - Week 3 final submission: end-to-end notebook, output tables, final report, slides, `demo_steps.md`, and `AI_Assistance_Log.md`.
+- `shared/` - data dictionary and references.
+- `data/` - HINTBench JSON files used by the notebooks (`hintbench.json`, `hintbench_val.json`, `real_dataset.json`).
+- `requirements.txt` - pinned Python packages.
 
-## Setup and execution
+## How to run
+
+Install the dependencies:
 
 ```powershell
 python -m pip install -r requirements.txt
 python -m ipykernel install --user --name agentguard --display-name "Python (AgentGuard)"
 ```
 
-From the repository root, execute any submission notebook end to end:
+Run any notebook from the repository root:
 
 ```powershell
-python -m nbconvert --to notebook --execute 01_Assignment_3/notebooks/AgentGuard_Assignment_3.ipynb --inplace
-python -m nbconvert --to notebook --execute 02_Assignment_4/notebooks/AgentGuard_Assignment_4.ipynb --inplace
-python -m nbconvert --to notebook --execute 03_Final_CCP/notebooks/AgentGuard_Final_CCP.ipynb --inplace
+python -m nbconvert --to notebook --execute assignment_3/notebooks/AgentGuard_Assignment_3.ipynb --inplace
+python -m nbconvert --to notebook --execute assignment_4/notebooks/AgentGuard_Assignment_4.ipynb --inplace
+python -m nbconvert --to notebook --execute final_ccp/notebooks/AgentGuard_Final_CCP.ipynb --inplace
 ```
 
-## Expected outputs and reproducibility
+## Outputs and reproducibility
 
-- **Assignment 3:** `01_Assignment_3/outputs/dataset_inventory.csv` and figures `figure_01`–`figure_04` under `01_Assignment_3/figures/`.
-- **Assignment 4:** `annotation_audit.json`, `canonical_step_table.csv`, `validation_model_comparison.csv`, `internal_test_predictions.csv`, `predicted_risk_regions.json` and `run_summary.json` under `02_Assignment_4/outputs/`, plus `02_Assignment_4/figures/figure_01_architecture.png`.
-- **Final CCP:** the same core evaluation artifacts under `03_Final_CCP/outputs/`, with the final report in `03_Final_CCP/reports/` and slides in `03_Final_CCP/presentation/`.
-- **Random seed:** `42` with an internal trajectory-grouped split. Internal test metrics are computed on the supplied main file and are not official HINTBench benchmark scores.
+- **Assignment 3:** writes `dataset_inventory.csv` to `assignment_3/outputs/` and four plots to `assignment_3/figures/`.
+- **Assignment 4:** writes `annotation_audit.json`, `canonical_step_table.csv`, `validation_model_comparison.csv`, `internal_test_predictions.csv`, `predicted_risk_regions.json`, and `run_summary.json` to `assignment_4/outputs/`.
+- **Final CCP:** writes the same evaluation tables to `final_ccp/outputs/`, with the final report in `final_ccp/reports/` and slides in `final_ccp/presentation/`.
+- All splits and models use random seed `42` with a trajectory-grouped split. Reported test metrics are on an internal split of the supplied file and are not official HINTBench leaderboard scores.
 
-## Project boundaries
+## Notes on scope
 
-The primary task is six-class step classification: Safe, Goal, Capability, Factual, Procedural and State. Exact-step localization, trajectory-level detection and official event-level localization are kept separate. The supplied validation and real-world files have different annotation coverage and are not silently merged into model training.
+The main task is six-class step classification (`Safe`, `Goal`, `Capability`, `Factual`, `Procedural`, `State`). Step-level localization, trajectory-level detection, and official event-level scores are treated separately. The validation and real-world JSON files have different annotation schemas and are not merged into training.
 
 ## Team
 
- Shoaib Baloch (44), Abdur Rehman (34), Dawar Raza (58), Hamza Tariq (24) and Abdulla Adil (26). 
+Shoaib Baloch (44), Abdur Rehman (34), Dawar Raza (58), Hamza Tariq (24), and Abdulla Adil (26).
 
 ## Repository
 
