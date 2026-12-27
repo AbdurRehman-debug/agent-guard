@@ -34,8 +34,8 @@ python -m nbconvert --to notebook --execute final_ccp/notebooks/AgentGuard_Final
 
 - **Assignment 3:** writes `dataset_inventory.csv` to `assignment_3/outputs/` and four plots to `assignment_3/figures/`.
 - **Assignment 4:** writes `annotation_audit.json`, `canonical_step_table.csv`, `validation_model_comparison.csv`, `internal_test_predictions.csv`, `predicted_risk_regions.json`, and `run_summary.json` to `assignment_4/outputs/`.
-- **Final CCP:** writes the same evaluation tables to `final_ccp/outputs/`, with the final report in `final_ccp/reports/` and slides in `final_ccp/presentation/`.
-- All splits and models use random seed `42` with a trajectory-grouped split. Reported test metrics are on an internal split of the supplied file and are not official HINTBench leaderboard scores.
+- **Final CCP:** writes the same evaluation tables plus `cv_5fold_results.csv` (5-fold `GroupKFold` CV uncertainty) to `final_ccp/outputs/`, with the final report in `final_ccp/reports/` and slides in `final_ccp/presentation/`.
+- **Key measured result (`LinearSVC`, C=0.25, seed 42):** internal grouped test Macro-F1 = `0.4816` (weighted-F1 = `0.9193`); 5-fold `GroupKFold` CV Macro-F1 = `0.4614 ± 0.0186` (weighted-F1 = `0.9189 ± 0.0029`). Internal test metrics are computed on the supplied main file and are not official HINTBench leaderboard scores.
 
 ## Notes on scope
 
